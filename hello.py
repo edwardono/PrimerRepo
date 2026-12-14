@@ -1,15 +1,21 @@
-print("Lista vacioa")
-vacia = []
-print(vacia)
+print("Acseder a los elementos de una lista")
 
-print()
+marcas = ["Apple","Sansung","XAwai","XAomi"]
+print(marcas)
 
-print("Lista con elementos")
-elementos = [1, 2, 3, 4, 5]
-print(elementos)
+marcas.append("Motorola")
+print(marcas)
 
-print()
-print("Lista heterogenea")
-mixta = [1, True, "hola", 3.4]
-print(mixta)
+marcas.append("Nokia")
+print(marcas)
 
+marcas.insert(1,"Sony")
+print(marcas)
+marcas.pop(4)
+print(marcas)
+marcas.remove("XAwai")
+print(marcas)
+marcas.reverse()
+print(marcas)
+marcas.reverse()
+print(marcas)
